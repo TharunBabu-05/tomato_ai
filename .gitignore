@@ -1,0 +1,6 @@
+.env
+data/
+node_modules/
+results/*.db
+results/*.log
+results/benchmark-data/
