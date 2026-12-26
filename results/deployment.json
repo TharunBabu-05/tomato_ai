@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/TharunBabu-05/tomato_ai",
+  "live_url": "https://13-235-137-171.sslip.io",
+  "region": "ap-south-1",
+  "lightsail_instance": "tomato-ai-gateway",
+  "lightsail_bundle": "micro_3_1",
+  "static_ip": "13.235.137.171",
+  "https": "Caddy with Let's Encrypt certificate, verified by Node fetch",
+  "public_checks": {
+    "/health": 200,
+    "/api/eval/providers": 200,
+    "/gateway/health": 200,
+    "/v1/models": 200
+  },
+  "provider_keys_configured": false,
+  "model_calls_verified": false,
+  "operational_status": "Control plane and gateway online; LLM calls need OPENAI_API_KEY and GEMINI_API_KEY"
+}

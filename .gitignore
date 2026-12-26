@@ -4,3 +4,5 @@ node_modules/
 results/*.db
 results/*.log
 results/benchmark-data/
+.secrets/
+results/lightsail-user-data-upload.sh

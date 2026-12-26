@@ -7,7 +7,7 @@ export const queuePath = path.join(dataDir, 'trace-queue.ndjson');
 export const providers = ['openai','gemini'];
 export const models = {
   openai: process.env.OPENAI_MODEL || 'gpt-4o-mini',
-  gemini: process.env.GEMINI_MODEL || 'gemini-2.0-flash'
+  gemini: process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite'
 };
 export const prices = {
   openai: {input:0.0125, output:0.05},

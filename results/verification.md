@@ -6,4 +6,4 @@ Run date: 2026-12-26 UTC. Environment: Windows, Node.js 24.22.3, local mock prov
 
 `node scripts/benchmark.mjs`: **50/50 streams completed**; p95 gateway overhead **2 ms**. Full numbers and methodology are in [metrics.json](metrics.json). The benchmark uses a local mock provider with a 40 ms delay. It does not prove live provider availability or production latency.
 
-Live OpenAI and Gemini calls could not be run in this workspace because provider API keys were not provided. The GitHub CLI account reports invalid credentials, and no hosting target is configured. A public GitHub repository and live URL have therefore not been created or claimed.
+The public repository and HTTPS endpoint are live. The deployed `/health`, `/api/eval/providers`, `/gateway/health`, and `/v1/models` endpoints returned HTTP 200 with normal TLS validation. OpenAI and Gemini calls remain unverified because no provider API keys were available. The gateway reports no configured providers until those keys are installed; chat calls return `503`. See [deployment.json](deployment.json) for the public deployment record.
