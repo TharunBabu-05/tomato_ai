@@ -8,6 +8,7 @@
   "lightsail_instance": "tomato-ai-gateway",
   "lightsail_bundle": "micro_3_1",
   "static_ip": "13.235.137.171",
+  "ssh_port_22": "closed after setup; reopen temporarily for administration",
   "https": "Caddy with Let's Encrypt certificate, verified by Node fetch",
   "public_checks": {
     "/health": 200,
